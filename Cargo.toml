@@ -10,6 +10,10 @@ readme = "README.md"
 keywords = ["autumn", "turso", "sqlite", "database", "plugin"]
 categories = ["database", "web-programming"]
 
+[workspace]
+# The xtask crate is the task runner. It is not published.
+members = [".", "xtask"]
+
 [features]
 default = []
 # Embedded sync with Turso Cloud (push and pull).
