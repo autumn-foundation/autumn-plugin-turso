@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-16
+
+### Changed
+
+- **Breaking:** Support `autumn-web` 0.12. The plugin now needs `autumn-web`
+  0.12. Apps on `autumn-web` 0.11 stay on 0.4.0.
+- The fleet has the name `turso` (`FLEET_NAME`). It joins the slot
+  ownership that the app shares between its fleets (`join_ownership`).
+
 ## [0.4.0] - 2026-11-20
 
 ### Changed
