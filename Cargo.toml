@@ -1,6 +1,6 @@
 [package]
 name = "autumn-plugin-turso"
-version = "0.4.0"
+version = "0.5.0"
 edition = "2024"
 rust-version = "1.97.0"
 license = "Apache-2.0"
@@ -24,7 +24,7 @@ fts = ["turso/fts"]
 fleet = ["autumn-web/db", "dep:http"]
 
 [dependencies]
-autumn-web = { version = "0.11", default-features = false }
+autumn-web = { version = "0.12", default-features = false }
 axum = { version = "0.8", default-features = false }
 futures = "0.3"
 http = { version = "1", optional = true }
@@ -38,7 +38,7 @@ tracing = "0.1"
 turso = { version = "0.8.3", default-features = false }
 
 [dev-dependencies]
-autumn-web = { version = "0.11", default-features = false, features = ["plugin-conformance", "sqlite"] }
+autumn-web = { version = "0.12", default-features = false, features = ["plugin-conformance", "sqlite"] }
 tempfile = "3"
 tokio = { version = "1", features = ["full", "test-util"] }
 

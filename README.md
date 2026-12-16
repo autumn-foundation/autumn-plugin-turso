@@ -1,16 +1,16 @@
 # autumn-plugin-turso
 
 A [Turso](https://github.com/tursodatabase/turso) database for
-[Autumn](https://crates.io/crates/autumn-web) 0.11. Turso is an embedded,
+[Autumn](https://crates.io/crates/autumn-web) 0.12. Turso is an embedded,
 SQLite-compatible engine. It needs no server. Turso Cloud sync is optional.
 
 ## Install
 
 ```toml
 [dependencies]
-autumn-plugin-turso = "0.4"
+autumn-plugin-turso = "0.5"
 # For Turso Cloud sync:
-# autumn-plugin-turso = { version = "0.4", features = ["sync"] }
+# autumn-plugin-turso = { version = "0.5", features = ["sync"] }
 ```
 
 ## Quick start
@@ -199,7 +199,7 @@ the `postgres` or the `sqlite` feature of `autumn-web`.
 
 ```toml
 [dependencies]
-autumn-plugin-turso = { version = "0.4", features = ["fleet"] }
+autumn-plugin-turso = { version = "0.5", features = ["fleet"] }
 ```
 
 ```rust,no_run
